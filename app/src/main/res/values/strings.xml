@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Biblioteca App</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">BIBLIOTECA</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="error_empty_fields">Por favor, rellena todos los campos</string>
+    <string name="welcome_message">¡Bienvenido!</string>
+
+    <!-- Home Screen -->
+    <string name="catalog_title">Catálogo de libros</string>
+    <string name="search_hint">Buscar por libro o autor</string>
+    <string name="status_available">Disponible</string>
+    <string name="status_unavailable">No disponible</string>
+    <string name="btn_borrow">Prestar</string>
+
+    <!-- Details Screen -->
+    <string name="details_title">Detalles del Libro</string>
+    <string name="btn_add_library">Añadir a mi biblioteca</string>
+    <string name="added_to_library">¡%1$s añadido a tu biblioteca!</string>
+    <string name="book_year_label">Año: %1$s</string>
+    <string name="must_login">Debes iniciar sesión para realizar esta acción</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Mi Perfil</string>
+    <string name="btn_logout">Cerrar sesión</string>
+    <string name="logged_in_as">Sesión iniciada como:</string>
+
+    <!-- Navigation -->
+    <string name="back">Atrás</string>
+</resources>

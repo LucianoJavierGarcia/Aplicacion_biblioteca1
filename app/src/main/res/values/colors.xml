@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores personalizados basados en el diseño -->
+    <color name="primary_dark">#1A3755</color> <!-- Azul oscuro para cabeceras y botones -->
+    <color name="background_light">#F5F7FA</color> <!-- Fondo gris muy claro -->
+    <color name="accent_orange">#F5A623</color> <!-- Naranja para estados como "Disponible" -->
+    <color name="text_secondary">#757575</color> <!-- Gris para textos secundarios -->
+    <color name="placeholder_blue">#D1E3F0</color> <!-- Azul claro para los placeholders de imágenes -->
+</resources>
